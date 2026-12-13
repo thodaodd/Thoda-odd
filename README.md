@@ -1,21 +1,10 @@
-# Thoda Odd website
+# Thoda Odd — Coming Soon
 
-A responsive static catalogue website built for GitHub Pages.
+A responsive GitHub Pages landing page with a purple header, the supplied Thoda Odd cat illustration, and the headline “FOR HOMES THAT REFUSE TO BE BORING!” plus “Coming soon...”.
 
-## Before publishing
-1. Open `script.js`.
-2. Replace `91XXXXXXXXXX` with your WhatsApp number (country code + number, digits only).
-3. Replace the Instagram URL with your real Instagram profile.
-4. Replace the CSS-generated product illustrations with real product photos when ready.
+## Publish
+1. Upload `index.html`, `style.css`, `script.js`, and the `images` folder to the root of the `main` branch of your GitHub repository.
+2. Keep your existing `CNAME` file unchanged.
+3. Commit the changes. GitHub Pages will deploy automatically.
 
-## Files
-- `index.html` — page content
-- `style.css` — visual styling and responsive layout
-- `script.js` — product filters, menu and contact links
-
-## Publish with GitHub Pages
-1. Upload the contents of this folder to the root of your `thoda-odd` repository.
-2. In the repository, open Settings → Pages.
-3. Under Build and deployment, select Deploy from a branch.
-4. Choose `main` and `/ (root)`, then Save.
-5. Wait for the published URL to appear.
+The navigation icons show small “coming soon” messages when clicked. The footer has intentionally been left out for now.
